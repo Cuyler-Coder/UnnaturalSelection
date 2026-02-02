@@ -1,0 +1,9 @@
+.DS_Store
+__pycache__/
+*.pyc
+.anaconda/
+.env
+.venv
+# If you have an environment folder inside here, ignore it:
+env/
+venv/
